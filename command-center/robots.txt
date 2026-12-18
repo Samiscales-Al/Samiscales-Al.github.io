@@ -1,0 +1,3 @@
+# NEXUS center: private platform, not for indexing
+User-agent: *
+Disallow: /

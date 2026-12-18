@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- The visitor's colour look, set before first paint (see LookSwitch in src/liquid/liquid.tsx). -->
+    <script>
+      (function () {
+        var look = 'simple'
+        try {
+          var saved = localStorage.getItem('nexus_look')
+          if (saved === 'simple' || saved === 'midnight' || saved === 'graphite' || saved === 'indigo' || saved === 'ribbon') look = saved
+        } catch (e) {}
+        document.documentElement.setAttribute('data-look', look)
+      })()
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>NEXUS — Command Center</title>
+    <meta
+      name="description"
+      content="NEXUS Command Center — your device-local AI brain. Image, voiceover and music generation, web search, CRM and automation tools in one platform."
+    />
+    <!-- Private platform: keep out of search indexes -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#070b14" />
+    <!-- Installed on a phone's Home Screen it opens full screen, like any other app. -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="NEXUS" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <!-- The dark ground from the first frame, before the styles arrive. -->
+    <style>html { background: #070b14; }</style>
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- One Fontshare request per family: a combined request returns the wrong
+         second family (Clash Grotesk or Switzer instead of Satoshi). -->
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-x-8XHZUk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-mF60BbUt.css">
+    <meta name="nexus-build" content="20261218142002-5768485">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
