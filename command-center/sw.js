@@ -7,8 +7,8 @@
 // What it never touches: the engine, Claude, fonts, or anything outside this
 // app's own folder.
 
-const BUILD = "20261219102128-59d5535"
-const FILES = ["apple-touch-icon.png","assets/__vite-browser-external-S1N0ctel.js","assets/index-4W3Ue7o0.js","assets/index-D1vowj6o.css","assets/node.browser-CoCA4oXv.js","favicon.ico","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","logo.png","manifest.webmanifest"]
+const BUILD = "20261219102521-f6d9275"
+const FILES = ["apple-touch-icon.png","assets/__vite-browser-external-ED4T9_nw.js","assets/index-CtmF4n5H.js","assets/index-DTiBH6hi.css","assets/node.browser-DnDlK5nv.js","favicon.ico","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","logo.png","manifest.webmanifest"]
 
 const CACHE = 'nexus-shell-' + BUILD
 const SCOPE = new URL('./', self.location.href)
